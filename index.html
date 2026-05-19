@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaAuth</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<button class="mode-toggle" id="modeToggle">🌙 Mode</button>
+
+<div class="container">
+
+  <!-- LEFT SECTION -->
+  <div class="left-section">
+    <h1>Modern Authentication System</h1>
+    <p>
+      Firebase-based secure login and registration system with protected dashboard,
+      dark mode, and modern UI design.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+  </div>
+
+  <!-- RIGHT SECTION -->
+  <div class="right-section">
+
+    <!-- REGISTER BOX -->
+    <div class="form-box" id="registerBox">
+      <h2>Create Account</h2>
+
+      <div class="input-box">
+        <input type="email" id="registerEmail" placeholder="Email">
+      </div>
+
+      <div class="input-box">
+        <input type="password" id="registerPassword" placeholder="Password">
+        <span class="toggle-password" onclick="togglePassword('registerPassword')">👁️</span>
+      </div>
+
+      <button class="btn" id="registerBtn">Register</button>
+
+      <div class="switch">
+        Already have an account?
+        <span id="showLogin">Login</span>
+      </div>
+    </div>
+
+    <!-- LOGIN BOX -->
+    <div class="form-box" id="loginBox" style="display:none;">
+      <h2>Welcome Back</h2>
+
+      <div class="input-box">
+        <input type="email" id="loginEmail" placeholder="Email">
+      </div>
+
+      <div class="input-box">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <span class="toggle-password" onclick="togglePassword('loginPassword')">👁️</span>
+      </div>
+
+      <button class="btn" id="loginBtn">Login</button>
+
+      <div class="switch">
+        Don't have an account?
+        <span id="showRegister">Register</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- IMPORTANT: ONLY ONE SCRIPT FILE -->
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
